@@ -40,3 +40,19 @@ Il macchinario richiede un litotipo contenente metano intrappolato; buoni biomi 
 
 ## Manutenzione
 Oltre a fornire acqua salata e vapore, il macchinario è esente da manutenzione.
+
+# LNG Absorption Chiller
+
+Questo macchinario serve per trasformare il metano (gas naturale) in [LNG](lng)
+
+Richiede vapore, che va inserito nella porta grigia, e metano (dalla porta magenta).
+Dalla porta viola invece uscirà il LNG.
+
+Il rapporto di riduzione è di 300:1, cioè 300 secchi di gas metano diventeranno 1 secchio di LNG.
+
+# LNG Heater
+
+Questo macchinario serve per ritrasformare il LNG in metano.
+Non richiede nessun'alimentazione esterna, una caldaia a condensazione si occuperà di riscaldare il LNG.
+
+Il rapporto di conversione è di 1:295, ovvero 1 secchio di LNG darà 295 secchi di gas metano (perché 5 secchi verranno consumati dalla caldaia interna).

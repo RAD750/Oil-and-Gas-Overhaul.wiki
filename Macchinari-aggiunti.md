@@ -50,6 +50,8 @@ Dalla porta viola invece uscirà il LNG.
 
 Il rapporto di riduzione è di 300:1, cioè 300 secchi di gas metano diventeranno 1 secchio di LNG.
 
+Per lavorare alla massima velocità, il macchinario richiede una caldaia 2x2x3 ad alta pressione (vapore surriscaldato) dedicata.
+
 # LNG Heater
 
 Questo macchinario serve per ritrasformare il LNG in metano.
